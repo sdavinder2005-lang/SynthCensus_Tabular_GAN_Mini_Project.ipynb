@@ -1,0 +1,2 @@
+# SynthCensus_Tabular_GAN_Mini_Project.ipynb
+SynthCensus_Tabular_GAN_Mini_Project.ipynb
